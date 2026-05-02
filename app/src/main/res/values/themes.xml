@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.StudySetupPersonalizer" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/sage_primary</item>
+        <item name="colorPrimaryVariant">@color/sage_dark</item>
+        <item name="colorOnPrimary">@color/surface_light</item>
+        <item name="colorSecondary">@color/sage_light</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.StudySetupPersonalizer" parent="Base.Theme.StudySetupPersonalizer"/>
+
+    <style name="Theme.Splash" parent="Theme.StudySetupPersonalizer">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

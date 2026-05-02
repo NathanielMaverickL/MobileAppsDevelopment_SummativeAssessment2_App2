@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvSetupTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Your Setup"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_light"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- MUSIC -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎵 Music"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnLofi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lo-fi"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnSilence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Silence"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnCafeNoise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cafe Noise"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- LIGHTING -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 Lighting"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnBright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bright"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnDim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dim"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- MODE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎯 Mode"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnFocus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Focus"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnChill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chill"
+            android:backgroundTint="@color/sage_light"
+            android:textColor="@color/sage_dark"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:id="@+id/tvCurrentSelections"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selected: ? | ? | ?"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary_light"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnSaveSetup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Setup ✓"
+            android:backgroundTint="@color/sage_primary"/>
+
+    </LinearLayout>
+</ScrollView>

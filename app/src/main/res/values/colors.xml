@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sage Green Palette -->
+    <color name="sage_primary">#7D9B76</color>
+    <color name="sage_dark">#4A6741</color>
+    <color name="sage_light">#B2C9AD</color>
+    <color name="sage_selected">#4A6741</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_light">#F4F7F4</color>
+    <color name="bg_dark">#1A2118</color>
+
+    <!-- Surfaces (cards/panels) -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#2C3B2A</color>
+
+    <!-- Text -->
+    <color name="text_primary_light">#1A2118</color>
+    <color name="text_primary_dark">#E8F0E7</color>
+    <color name="text_secondary_light">#5C7057</color>
+    <color name="text_secondary_dark">#A8C4A2</color>
+
+    <!-- Button unselected state -->
+    <color name="btn_unselected_light">#FFFFFF</color>
+    <color name="btn_unselected_dark">#3D4F3B</color>
+    <color name="btn_unselected_text_light">#4A6741</color>
+    <color name="btn_unselected_text_dark">#B2C9AD</color>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/bg_light">
+
+    <TextView
+        android:id="@+id/tvViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Study Setup"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_light"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎵 Music"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary_light"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvMusic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Not set yet"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/sage_dark"
+        android:layout_marginBottom="28dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💡 Lighting"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary_light"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvLighting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Not set yet"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/sage_dark"
+        android:layout_marginBottom="28dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯 Mode"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary_light"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Not set yet"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/sage_dark"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnEditSetup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit My Setup"
+        android:backgroundTint="@color/sage_primary"/>
+
+</LinearLayout>
